@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+scikit-learn
+joblib
+matplotlib
+shap
+fpdf2
+pyarrow==25.0.1
+numpy==1.26.4
