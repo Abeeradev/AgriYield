@@ -1,10 +1,10 @@
+pyarrow==25.0.1
+numpy==1.26.4
 streamlit
 pandas
 numpy
-scikit-learn
+scikit-learn==1.9.0
 joblib
 matplotlib
 shap
 fpdf2
-pyarrow==25.0.1
-numpy==1.26.4
