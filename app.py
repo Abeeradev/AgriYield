@@ -5,6 +5,12 @@ import joblib
 import json
 import hashlib
 
+import os, urllib.request
+
+MODEL_URL = "https://github.com/Abeeradev/AgriYield/releases/download/v1.0/model.pkl"
+if not os.path.exists("model.pkl"):
+    urllib.request.urlretrieve(MODEL_URL, "model.pkl")
+    
 st.set_page_config(
     page_title="AgriYield",
     page_icon="🌿",
